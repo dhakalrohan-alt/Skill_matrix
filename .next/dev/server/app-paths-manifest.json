@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/home/activity/page": "app/home/activity/page.js",
+  "/home/leaderboard/page": "app/home/leaderboard/page.js",
+  "/home/page": "app/home/page.js",
+  "/home/svm/page": "app/home/svm/page.js",
+  "/lead/employees/page": "app/lead/employees/page.js",
+  "/lead/page": "app/lead/page.js",
+  "/lead/svm/page": "app/lead/svm/page.js",
+  "/lead/tasks/page": "app/lead/tasks/page.js",
+  "/page": "app/page.js"
+}

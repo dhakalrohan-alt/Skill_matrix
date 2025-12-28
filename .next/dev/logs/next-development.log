@@ -1,0 +1,27 @@
+[00:00:02.249] Server  LOG      ✓ Ready in 1671ms
+[00:00:08.087] Server  LOG      ○ Compiling / ...
+[00:00:09.933] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:57.497] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:08.791] Server  LOG      ✓ Compiled in 155ms
+[00:10:13.662] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:36.032] Server  LOG      ✓ Compiled in 96ms
+[00:48:58.626] Server  LOG      ✓ Compiled in 759ms
+[00:48:59.771] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:07.609] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:31.256] Server  LOG      ✓ Compiled in 240ms
+[00:52:31.874] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:06.303] Server  LOG      ✓ Compiled in 252ms
+[00:55:49.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:10.030] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:20.829] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:54.787] Server  LOG      ✓ Compiled in 184ms
+[00:56:55.896] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/home/layout.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:56:56.554] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:48.971] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:57.613] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:00:46.621] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:01:43.519] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:07:01.933] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/home/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:07:02.363] Server  LOG      ✓ Compiled in 44ms
+[01:07:02.669] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:20:17.745] Server  LOG      ✓ Compiled in 41ms

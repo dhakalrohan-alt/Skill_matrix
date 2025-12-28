@@ -9,14 +9,19 @@ export default function LogoutButton() {
 
   async function handleLogout() {
     await signOut(auth);
-    router.push("/");
+    router.replace("/");
   }
 
   return (
     <button
-      className="employee-nav-item"
       onClick={handleLogout}
-      style={{ marginTop: "auto" }}
+      style={{
+        background: "transparent",
+        border: "none",
+        color: "#fca5a5",
+        cursor: "pointer",
+        fontSize: "0.85rem",
+      }}
     >
       Logout
     </button>

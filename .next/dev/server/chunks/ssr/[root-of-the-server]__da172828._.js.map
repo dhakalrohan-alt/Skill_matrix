@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/abcom/Desktop/Employee_Dashboard/app/home/leaderboard/page.tsx"],"sourcesContent":["export default function LeaderboardPage() {\r\n    return (\r\n      <div>\r\n        <h1 className=\"section-title\">Leaderboard</h1>\r\n        <p className=\"section-subtitle\">\r\n          This page will show rankings of employees based on performance.\r\n        </p>\r\n        <div className=\"section-card\">Leaderboard coming soon.</div>\r\n      </div>\r\n    );\r\n  }\r\n  "],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBACE,8OAAC;;0BACC,8OAAC;gBAAG,WAAU;0BAAgB;;;;;;0BAC9B,8OAAC;gBAAE,WAAU;0BAAmB;;;;;;0BAGhC,8OAAC;gBAAI,WAAU;0BAAe;;;;;;;;;;;;AAGpC"}}]
+}

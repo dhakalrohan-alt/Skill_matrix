@@ -4,155 +4,259 @@ import { useEffect, useState } from "react";
 import {
   addDoc,
   collection,
-  serverTimestamp,
   getDocs,
+  query,
+  where,
+  serverTimestamp,
 } from "firebase/firestore";
-import { db, auth } from "@/lib/firebase";
-import { useRouter } from "next/navigation";
+import { auth, db } from "@/lib/firebase";
 
-/* ---------- Types ---------- */
+interface ModuleInput {
+  title: string;
+  deadline: string;
+}
 
-type Employee = {
-  uid: string;
-  name: string;
-  email: string;
-};
-
-/* ---------- Constants ---------- */
-
-const MODULES = [
-  "Project setup",
-  "Login & role handling",
-  "Dashboard layout",
-  "Task management",
-  "Testing & fixes",
-];
-
-/* ---------- Component ---------- */
-
-export default function LeadTasksPage() {
-  const router = useRouter();
+export default function LeadTaskPage() {
   const [title, setTitle] = useState("");
-  const [employees, setEmployees] = useState<Employee[]>([]);
-  const [modules, setModules] = useState(
-    MODULES.map((m) => ({
-      title: m,
-      assignedTo: "",
-      deadline: "",
-    }))
-  );
+  const [description, setDescription] = useState("");
+  const [employees, setEmployees] = useState<any[]>([]);
+  const [employeeId, setEmployeeId] = useState("");
+  const [moduleCount, setModuleCount] = useState(0);
+  const [modules, setModules] = useState<ModuleInput[]>([]);
+  const [loading, setLoading] = useState(false);
 
-  /* ---------- Load Employees ---------- */
-
+  // Fetch only employees
   useEffect(() => {
-    async function loadEmployees() {
-      const snap = await getDocs(collection(db, "users"));
-
-      const data: Employee[] = snap.docs
-        .map((doc) => ({
-          uid: doc.id,
-          ...(doc.data() as any),
+    async function fetchEmployees() {
+      const q = query(
+        collection(db, "users"),
+        where("role", "==", "employee")
+      );
+      const snap = await getDocs(q);
+      setEmployees(
+        snap.docs.map((doc) => ({
+          id: doc.id,
+          ...doc.data(),
         }))
-        .filter((u) => u.role === "employee")
-        .map((u) => ({
-          uid: u.uid,
-          name: u.name || u.email,
-          email: u.email,
-        }));
-
-      setEmployees(data);
+      );
     }
-
-    loadEmployees();
+    fetchEmployees();
   }, []);
 
-  /* ---------- Handlers ---------- */
-
-  function updateModule(
-    index: number,
-    field: "assignedTo" | "deadline",
-    value: string
-  ) {
-    setModules((prev) => {
-      const copy = [...prev];
-      copy[index] = { ...copy[index], [field]: value };
-      return copy;
-    });
-  }
-
-  async function saveTask() {
-    if (!auth.currentUser) return;
-
-    const taskRef = await addDoc(collection(db, "tasks"), {
-      title,
-      createdBy: auth.currentUser.uid,
-      createdAt: serverTimestamp(),
-    });
-
-    for (const mod of modules) {
-      await addDoc(collection(db, "modules"), {
-        taskId: taskRef.id,
-        title: mod.title,
-        assignedTo: mod.assignedTo,
-        deadline: mod.deadline,
-        status: "pending",
-      });
+  // Handle module count
+  function handleModuleCountChange(count: number) {
+    if (count < 1) {
+      setModules([]);
+      setModuleCount(0);
+      return;
     }
 
-    router.push("/lead");
+    setModuleCount(count);
+    setModules(
+      Array.from({ length: count }, () => ({
+        title: "",
+        deadline: "",
+      }))
+    );
   }
 
-  /* ---------- UI ---------- */
+  // Update module fields
+  function updateModule(
+    index: number,
+    field: "title" | "deadline",
+    value: string
+  ) {
+    const updated = [...modules];
+    updated[index][field] = value;
+    setModules(updated);
+  }
+
+  async function assignTask() {
+    if (!title || !description || !employeeId || modules.length === 0) {
+      alert("Please complete all fields");
+      return;
+    }
+
+    for (const mod of modules) {
+      if (!mod.title || !mod.deadline) {
+        alert("All modules must have description and deadline");
+        return;
+      }
+    }
+
+    try {
+      setLoading(true);
+
+      // Create task
+      const taskRef = await addDoc(collection(db, "tasks"), {
+        title,
+        description,
+        assignedTo: employeeId,
+        status: "assigned",
+        createdBy: auth.currentUser?.uid,
+        createdAt: serverTimestamp(),
+      });
+
+      // Create modules
+      for (const mod of modules) {
+        await addDoc(collection(db, "modules"), {
+          taskId: taskRef.id,
+          title: mod.title,
+          deadline: mod.deadline,
+          status: "pending",
+        });
+      }
+
+      // Reset form
+      setTitle("");
+      setDescription("");
+      setEmployeeId("");
+      setModuleCount(0);
+      setModules([]);
+
+      alert("Task assigned successfully");
+    } catch (err) {
+      console.error(err);
+      alert("Failed to assign task");
+    } finally {
+      setLoading(false);
+    }
+  }
 
   return (
-    <div className="employee-main">
-      <h1 className="section-title">Assign Task</h1>
-      <p className="section-subtitle">
-        Assign modules to employees
-      </p>
-
-      <input
-        className="login-input"
-        placeholder="Task title"
-        value={title}
-        onChange={(e) => setTitle(e.target.value)}
-      />
-
-      <div className="task-grid">
-        {modules.map((mod, i) => (
-          <div key={i} className="task-card">
-            <strong>{mod.title}</strong>
-
-            <select
-              className="login-input"
-              value={mod.assignedTo}
-              onChange={(e) =>
-                updateModule(i, "assignedTo", e.target.value)
-              }
-            >
-              <option value="">Select employee</option>
-              {employees.map((emp) => (
-                <option key={emp.uid} value={emp.uid}>
-                  {emp.name}
-                </option>
-              ))}
-            </select>
-
-            <input
-              type="date"
-              className="login-input"
-              value={mod.deadline}
-              onChange={(e) =>
-                updateModule(i, "deadline", e.target.value)
-              }
-            />
-          </div>
-        ))}
+    <>
+      {/* Page Header */}
+      <div style={{ marginBottom: "24px" }}>
+        <h1 className="section-title">Assign Task</h1>
+        <p className="section-subtitle">
+          Create tasks with custom modules and deadlines
+        </p>
       </div>
 
-      <button className="login-button" onClick={saveTask}>
-        Save Task
-      </button>
-    </div>
+      {/* Task Card */}
+      <div
+        className="section-card"
+        style={{
+          maxWidth: "640px",
+          padding: "24px",
+        }}
+      >
+        {/* Task Name */}
+        <div style={{ marginBottom: "18px" }}>
+          <label className="login-label">Task Name</label>
+          <input
+            className="login-input"
+            style={{ width: "100%" }}
+            placeholder="e.g. Build Employee Dashboard"
+            value={title}
+            onChange={(e) => setTitle(e.target.value)}
+          />
+        </div>
+
+        {/* Task Description */}
+        <div style={{ marginBottom: "18px" }}>
+          <label className="login-label">Task Description</label>
+          <textarea
+            className="login-input"
+            style={{ width: "100%", minHeight: "100px" }}
+            placeholder="Describe the task clearly"
+            value={description}
+            onChange={(e) => setDescription(e.target.value)}
+          />
+        </div>
+
+        {/* Assign To */}
+        <div style={{ marginBottom: "18px" }}>
+          <label className="login-label">Assign To</label>
+          <select
+            className="login-input"
+            style={{ width: "100%" }}
+            value={employeeId}
+            onChange={(e) => setEmployeeId(e.target.value)}
+          >
+            <option value="">Select employee</option>
+            {employees.map((emp) => (
+              <option key={emp.id} value={emp.id}>
+                {emp.email}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        {/* Module Count */}
+        <div style={{ marginBottom: "24px" }}>
+          <label className="login-label">Number of Modules</label>
+          <input
+            type="number"
+            min={1}
+            className="login-input"
+            style={{ width: "100%" }}
+            value={moduleCount || ""}
+            onChange={(e) =>
+              handleModuleCountChange(Number(e.target.value))
+            }
+          />
+        </div>
+
+        {/* Modules */}
+        {modules.map((mod, index) => (
+          <div
+            key={index}
+            style={{
+              marginBottom: "20px",
+              padding: "16px",
+              borderRadius: "12px",
+              background: "#120020",
+              border: "1px solid rgba(255,255,255,0.08)",
+            }}
+          >
+            <div
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: 600,
+                marginBottom: "12px",
+                color: "#c4b5fd",
+              }}
+            >
+              Module {index + 1}
+            </div>
+
+            <div style={{ marginBottom: "12px" }}>
+              <input
+                className="login-input"
+                style={{ width: "100%" }}
+                placeholder="Module description"
+                value={mod.title}
+                onChange={(e) =>
+                  updateModule(index, "title", e.target.value)
+                }
+              />
+            </div>
+
+            <div>
+              <input
+                type="date"
+                className="login-input"
+                style={{ width: "100%" }}
+                value={mod.deadline}
+                onChange={(e) =>
+                  updateModule(index, "deadline", e.target.value)
+                }
+              />
+            </div>
+          </div>
+        ))}
+
+        {/* Submit */}
+        <button
+          className="login-button"
+          style={{ width: "100%", marginTop: "16px" }}
+          onClick={assignTask}
+          disabled={loading}
+        >
+          {loading ? "Assigning..." : "Assign Task"}
+        </button>
+      </div>
+    </>
   );
 }
