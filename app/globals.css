@@ -688,3 +688,13 @@ body {
     font-size: 1rem;
   }
 }
+/* ============================= */
+/* === Date picker icon color === */
+/* ============================= */
+
+/* Calendar icon — exact match to #7322B5 */
+.login-input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0) saturate(100%) invert(23%) sepia(89%)
+    saturate(3100%) hue-rotate(262deg) brightness(88%) contrast(96%);
+  cursor: pointer;
+}

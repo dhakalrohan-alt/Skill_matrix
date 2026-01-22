@@ -1,27 +1,69 @@
-[00:00:02.249] Server  LOG      ✓ Ready in 1671ms
-[00:00:08.087] Server  LOG      ○ Compiling / ...
-[00:00:09.933] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:09:57.497] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:10:08.791] Server  LOG      ✓ Compiled in 155ms
-[00:10:13.662] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:31:36.032] Server  LOG      ✓ Compiled in 96ms
-[00:48:58.626] Server  LOG      ✓ Compiled in 759ms
-[00:48:59.771] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:51:07.609] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:52:31.256] Server  LOG      ✓ Compiled in 240ms
-[00:52:31.874] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:54:06.303] Server  LOG      ✓ Compiled in 252ms
-[00:55:49.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:56:10.030] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:56:20.829] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:56:54.787] Server  LOG      ✓ Compiled in 184ms
-[00:56:55.896] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/home/layout.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[00:56:56.554] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:57:48.971] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:57:57.613] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:00:46.621] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:01:43.519] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:07:01.933] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./app/home/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[01:07:02.363] Server  LOG      ✓ Compiled in 44ms
-[01:07:02.669] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:20:17.745] Server  LOG      ✓ Compiled in 41ms
+[00:00:45.442] Server  LOG      ✓ Ready in 36.4s
+[00:00:48.558] Server  LOG      ○ Compiling / ...
+[00:01:13.121] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:20.726] Server  LOG      ✓ Compiled in 131ms
+[00:03:21.194] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.231] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.241] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.249] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.252] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.254] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.257] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.260] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.263] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:21.269] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.273] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.275] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.276] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.277] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.278] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.278] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.279] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.281] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:21.345] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.388] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.394] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.398] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.401] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.406] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.408] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.409] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.412] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:21.435] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.479] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.511] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.524] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.534] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.542] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.546] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.613] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:21.663] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:24.294] Server  LOG      ○ Compiling /_error ...
+[00:03:29.865] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.866] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.867] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.867] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.868] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.868] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.871] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.871] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.872] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:29.879] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.880] Server  ERROR   C:\Users\HP\Skill_matrix\.next\dev\server\chunks\ssr\node_modules_next_dist_de67f6ae._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.881] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.881] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.882] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.882] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.883] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.883] Server  ERROR   C:\Users\HP\Skill_matrix\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:03:29.884] Server  ERROR    ⨯ Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:30.237] Browser ERROR   uncaughtError: Error: The default export is not a React Component in "/lead/tasks/page"
+[00:03:48.532] Server  LOG      ✓ Compiled in 143ms
+[00:03:55.797] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:52.611] Server  LOG      ✓ Compiled in 160ms
+[00:10:41.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:02.869] Server  LOG      ✓ Compiled in 117ms
+[00:22:07.745] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:34.082] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:48.575] Browser ERROR   unhandledRejection: FirebaseError: Function addDoc() called with invalid data. Unsupported field value: undefined (found in field attachment.name in document modules/s0udsG6cSV2MDmpfsK4w)
+[00:38:53.799] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
